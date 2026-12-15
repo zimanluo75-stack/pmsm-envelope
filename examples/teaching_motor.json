@@ -1,0 +1,20 @@
+{
+  "motor": {
+    "pole_pairs": 3,
+    "rs_ohm": 0.37,
+    "ld_h": 0.009,
+    "lq_h": 0.013,
+    "pm_flux_wb": 0.105
+  },
+  "limits": {
+    "current_peak_a": 8.0,
+    "dc_bus_v": 84.0,
+    "voltage_utilization": 0.95
+  },
+  "sweep": {
+    "start_rpm": 0,
+    "stop_rpm": 5500,
+    "points": 12,
+    "id_samples": 257
+  }
+}
